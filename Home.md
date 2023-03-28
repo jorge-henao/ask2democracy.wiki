@@ -16,7 +16,7 @@ Dapa Pre-proccessing:
 * Instructions dataset with context given question generation samples
 
 ## Reader: 
-Pretrained tests: bertin models project
+* Pretrained tests: bertin models project
 * squad dataset/tunning
 ## Retriever: 
 * Pretrained tests. sentence transformers adapted to spanish
