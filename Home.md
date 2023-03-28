@@ -1,7 +1,7 @@
 # Welcome to the ask2democracy wiki!
 
 
-**Key elements of the system: Preproccessing, Retriever, Reader and storage.**
+**Key elements of the system: Preproccessing, Retriever, Reader, Generator and storage.**
 * Pre-proccessing: every document was splited (per articles , chapters or pages)
 * Storage: Pinnecone store all the documents embeddings using 384 dimensions/cosine similarity
 * Retriever: Get candidate documents for a query using sentence transformers.
