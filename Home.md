@@ -1,4 +1,4 @@
-Welcome to the ask2democracy wiki!
+# Welcome to the ask2democracy wiki!
 
 
 ### Key elements of the system: Preproccessing, Retriever, Reader and storage.
